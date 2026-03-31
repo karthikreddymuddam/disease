@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Profile</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+text-align:center;
+padding:40px;
+}
+
+.card{
+background:white;
+width:400px;
+margin:auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>User Profile</h1>
+
+<div class="card">
+
+<h3 id="username"></h3>
+
+<p>Email: user@example.com</p>
+
+<a href="index.html">Back to Home</a>
+
+</div>
+
+<script>
+
+let username = localStorage.getItem("username");
+
+if(username){
+document.getElementById("username").innerText = "Name: " + username;
+}
+
+</script>
+
+</body>
+</html>
